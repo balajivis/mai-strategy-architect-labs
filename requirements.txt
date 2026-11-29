@@ -1,0 +1,3 @@
+# Only tools/cold_read.py needs these. tools/score.py runs on plain Python 3.
+openai>=1.40
+python-dotenv>=1.0

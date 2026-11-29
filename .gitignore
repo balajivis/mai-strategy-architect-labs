@@ -1,0 +1,8 @@
+# your key lives here, and only here
+.env
+
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
